@@ -1,0 +1,11 @@
+# 접속 정보와 비밀 값은 올리지 않는다
+.env
+.env.*
+*.creds
+*.key
+*.pem
+secrets/
+.cotal/
+
+.claude/settings.local.json
+.DS_Store
