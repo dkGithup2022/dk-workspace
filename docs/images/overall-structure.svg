@@ -1,136 +1,182 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 1790" width="1480" height="1790" font-family="'DejaVu Sans Mono','WenQuanYi Zen Hei Mono','Noto Sans Mono CJK KR',monospace" xmlns:c2pa="http://c2pa.org/manifest">
-<title>작업환경 전체 구조</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 2826" width="1560" height="2826" font-family="'DejaVu Sans Mono','WenQuanYi Zen Hei Mono','Noto Sans Mono CJK KR',monospace" xmlns:c2pa="http://c2pa.org/manifest">
+<title>작업환경 전체 구조 (2026-12-30 보강)</title>
 <defs><marker id="a" viewBox="0 0 16 16" refX="14" refY="8" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M2 2L14 8L2 14" fill="none" stroke="#555555" stroke-width="2.6"/></marker></defs>
-<rect width="1480" height="1790" fill="#fff"/>
-
-<!-- 사람과 접속하는 앱 -->
-<rect x="220" y="120" width="286" height="144" rx="7" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.9"/>
-<text x="243" y="154" font-size="22.5" fill="#555555" text-anchor="start">모바일</text>
-<rect x="220" y="350" width="900" height="582" rx="7" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.9"/>
-<text x="243" y="384" font-size="22.5" fill="#555555" text-anchor="start">노트북</text>
-<rect x="40" y="500" width="110" height="68" rx="7" fill="#fbeccb" stroke="#b8862b" stroke-width="1.9"/>
-<text x="95.0" y="543.0" font-size="26" fill="#000000" text-anchor="middle">사람</text>
-<rect x="243" y="173" width="240" height="68" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
-<text x="363.0" y="216.0" font-size="26" fill="#000000" text-anchor="middle">Claude 앱</text>
-<rect x="243" y="500" width="240" height="68" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
-<text x="363.0" y="543.0" font-size="26" fill="#000000" text-anchor="middle">데스크톱 앱</text>
-<rect x="243" y="660" width="240" height="68" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
-<text x="363.0" y="703.0" font-size="26" fill="#000000" text-anchor="middle">터미널</text>
-<path d="M150 534H240" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
-<path d="M185 534V207H240" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
-<path d="M185 534V694H240" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
-<circle cx="185" cy="534" r="6.5" fill="#555555"/>
-
-<!-- 세션 -->
-<rect x="697" y="40" width="423" height="266" rx="7" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.9"/>
-<text x="720" y="74" font-size="22.5" fill="#555555" text-anchor="start">클라우드</text>
-<rect x="720" y="403" width="377" height="506" rx="7" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.9"/>
-<text x="743" y="437" font-size="22.5" fill="#555555" text-anchor="start">Claude Code 세션 여러 개</text>
-<rect x="720" y="93" width="377" height="185" rx="7" fill="#dcebfb" stroke="#3478c0" stroke-width="1.9"/>
-<text x="908.5" y="132" font-size="26" fill="#000000" text-anchor="middle">클라우드 세션</text>
-<rect x="735" y="152" width="347" height="52" rx="7" fill="#fbe0d6" stroke="#c4593a" stroke-width="1.9"/>
-<text x="908.5" y="187.0" font-size="26" fill="#000000" text-anchor="middle">스킬 플러그인</text>
-<rect x="735" y="212" width="347" height="52" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
-<text x="908.5" y="247.0" font-size="26" fill="#000000" text-anchor="middle">Cotal 플러그인</text>
-<rect x="743" y="456" width="331" height="185" rx="7" fill="#d5f2ea" stroke="#2a8f6f" stroke-width="1.9"/>
-<text x="908.5" y="495" font-size="26" fill="#000000" text-anchor="middle">노트북 세션 1</text>
-<rect x="758" y="515" width="301" height="52" rx="7" fill="#fbe0d6" stroke="#c4593a" stroke-width="1.9"/>
-<text x="908.5" y="550.0" font-size="26" fill="#000000" text-anchor="middle">스킬 플러그인</text>
-<rect x="758" y="575" width="301" height="52" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
-<text x="908.5" y="610.0" font-size="26" fill="#000000" text-anchor="middle">Cotal 플러그인</text>
-<rect x="743" y="701" width="331" height="185" rx="7" fill="#d5f2ea" stroke="#2a8f6f" stroke-width="1.9"/>
-<text x="908.5" y="740" font-size="26" fill="#000000" text-anchor="middle">노트북 세션 2</text>
-<rect x="758" y="760" width="301" height="52" rx="7" fill="#fbe0d6" stroke="#c4593a" stroke-width="1.9"/>
-<text x="908.5" y="795.0" font-size="26" fill="#000000" text-anchor="middle">스킬 플러그인</text>
-<rect x="758" y="820" width="301" height="52" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
-<text x="908.5" y="855.0" font-size="26" fill="#000000" text-anchor="middle">Cotal 플러그인</text>
-
-<!-- 앱에서 세션으로 -->
-<path d="M483 194H717" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
-<path d="M483 214H650V480H717" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
-<path d="M483 521H590V250H639A11 11 0 0 1 661 250H717" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
-<path d="M483 547H717" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
-<path d="M483 694H717" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
-<text x="664" y="336" font-size="22.5" fill="#555555" text-anchor="start">원격 제어</text>
-
-<!-- 노트북 세션끼리 메시지 -->
-<path d="M800 644V698" fill="none" stroke="#555555" stroke-width="2.8" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="818" y="679" font-size="22.5" fill="#555555" text-anchor="start">기본 메시지 기능</text>
-
-<!-- 스킬 저장소와 설치 -->
-<rect x="220" y="976" width="836" height="142" rx="7" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.9"/>
-<text x="243" y="1010" font-size="22.5" fill="#555555" text-anchor="start">스킬 저장소 (GitHub)</text>
-<rect x="243" y="1030" width="190" height="62" rx="7" fill="#fbe0d6" stroke="#c4593a" stroke-width="1.9"/>
-<text x="338.0" y="1070.0" font-size="26" fill="#000000" text-anchor="middle">코딩</text>
-<rect x="443" y="1030" width="190" height="62" rx="7" fill="#fbe0d6" stroke="#c4593a" stroke-width="1.9"/>
-<text x="538.0" y="1070.0" font-size="26" fill="#000000" text-anchor="middle">기획</text>
-<rect x="643" y="1030" width="190" height="62" rx="7" fill="#fbe0d6" stroke="#c4593a" stroke-width="1.9"/>
-<text x="738.0" y="1070.0" font-size="26" fill="#000000" text-anchor="middle">리서치</text>
-<rect x="843" y="1030" width="190" height="62" rx="7" fill="#fbe0d6" stroke="#c4593a" stroke-width="1.9"/>
-<text x="938.0" y="1070.0" font-size="26" fill="#000000" text-anchor="middle">connect</text>
-<path d="M1056 1061H1155V178H1085" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="9 7" marker-end="url(#a)"/>
-<path d="M1155 541H1062" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="9 7" marker-end="url(#a)"/>
-<circle cx="1155" cy="541" r="6.5" fill="#555555"/>
-<path d="M1155 786H1062" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="9 7" marker-end="url(#a)"/>
-<circle cx="1155" cy="786" r="6.5" fill="#555555"/>
-<text x="1140" y="962" font-size="22.5" fill="#555555" text-anchor="end">스킬 설치</text>
-
-<!-- Cotal 메시지 -->
-<path d="M1100 113H1225V1217" fill="none" stroke="#555555" stroke-width="2.8" marker-start="url(#a)" marker-end="url(#a)"/>
-<path d="M1225 476H1166A11 11 0 0 0 1144 476H1077" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
-<circle cx="1225" cy="476" r="6.5" fill="#555555"/>
-<path d="M1225 721H1166A11 11 0 0 0 1144 721H1077" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
-<circle cx="1225" cy="721" r="6.5" fill="#555555"/>
-<text x="1239" y="336" font-size="22.5" fill="#555555" text-anchor="start">메시지</text>
-
-<!-- Hindsight 기억 -->
-<path d="M1320 1217V140H1236A11 11 0 0 0 1214 140H1100" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="2.8 5" marker-start="url(#a)" marker-end="url(#a)"/>
-<path d="M1320 503H1236A11 11 0 0 0 1214 503H1166A11 11 0 0 0 1144 503H1077" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="2.8 5" marker-end="url(#a)"/>
-<circle cx="1320" cy="503" r="6.5" fill="#555555"/>
-<path d="M1320 748H1236A11 11 0 0 0 1214 748H1166A11 11 0 0 0 1144 748H1077" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="2.8 5" marker-end="url(#a)"/>
-<circle cx="1320" cy="748" r="6.5" fill="#555555"/>
-<text x="1334" y="321" font-size="22.5" fill="#555555" text-anchor="start">기억</text>
-<text x="1334" y="350" font-size="22.5" fill="#555555" text-anchor="start">저장과 검색</text>
-<g transform="translate(0 370)">
-
-<!-- 홈서버 -->
-<rect x="1110" y="850" width="270" height="76" rx="7" fill="#eeeeee" stroke="#888888" stroke-width="1.9"/>
-<text x="1245.0" y="897.0" font-size="26" fill="#000000" text-anchor="middle">Cloudflare</text>
-<rect x="40" y="790" width="1010" height="540" rx="7" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.9"/>
-<text x="63" y="824" font-size="22.5" fill="#555555" text-anchor="start">홈서버 (쿠버네티스, 노드 1대)</text>
-<rect x="777" y="850" width="250" height="76" rx="7" fill="#eeeeee" stroke="#888888" stroke-width="1.9"/>
-<text x="902.0" y="897.0" font-size="26" fill="#000000" text-anchor="middle">ingress-nginx</text>
-<path d="M1110 888H1030" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
-<path d="M777 888H715V1180H653" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
-<path d="M715 945H653" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
-<circle cx="715" cy="945" r="6.5" fill="#555555"/>
-<rect x="63" y="843" width="587" height="206" rx="7" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.9"/>
-<text x="86" y="877" font-size="22.5" fill="#555555" text-anchor="start">Cotal: 파드 1개, {접속 URL, 비공개}</text>
-<rect x="86" y="895" width="175" height="62" rx="7" fill="#dcebfb" stroke="#3478c0" stroke-width="1.9"/>
-<text x="173.5" y="935.0" font-size="26" fill="#000000" text-anchor="middle">포트 전달</text>
-<rect x="269" y="895" width="175" height="62" rx="7" fill="#dcebfb" stroke="#3478c0" stroke-width="1.9"/>
-<text x="356.5" y="935" font-size="24" fill="#000000" text-anchor="middle">메시지 브로커</text>
-<rect x="452" y="895" width="175" height="62" rx="7" fill="#dcebfb" stroke="#3478c0" stroke-width="1.9"/>
-<text x="539.5" y="935.0" font-size="26" fill="#000000" text-anchor="middle">전달 담당</text>
-<text x="86" y="994" font-size="22.5" fill="#555555" text-anchor="start">메시지는 디스크에 보관</text>
-<text x="86" y="1026" font-size="22.5" fill="#555555" text-anchor="start">접속 중인 목록은 램에만 있음</text>
-<rect x="63" y="1067" width="587" height="240" rx="7" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.9"/>
-<text x="86" y="1101" font-size="22.5" fill="#555555" text-anchor="start">Hindsight: 파드 3개</text>
-<rect x="86" y="1119" width="541" height="52" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
-<text x="104" y="1154" font-size="24" fill="#000000" text-anchor="start">API</text>
-<text x="610" y="1153" font-size="22.5" fill="#555555" text-anchor="end">{API 접속 URL, 비공개}</text>
-<rect x="86" y="1179" width="541" height="52" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
-<text x="104" y="1214" font-size="24" fill="#000000" text-anchor="start">관리 화면</text>
-<text x="610" y="1213" font-size="22.5" fill="#555555" text-anchor="end">{화면 접속 URL, 비공개}</text>
-<rect x="86" y="1239" width="541" height="52" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
-<text x="104" y="1274" font-size="24" fill="#000000" text-anchor="start">PostgreSQL</text>
-
-<!-- 범례 -->
-<path d="M63 1372H125" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
-<text x="140" y="1380" font-size="22.5" fill="#555555" text-anchor="start">접속, 메시지</text>
-<path d="M370 1372H432" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="9 7" marker-end="url(#a)"/>
-<text x="447" y="1380" font-size="22.5" fill="#555555" text-anchor="start">스킬 설치</text>
-<path d="M640 1372H702" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="2.8 5" marker-end="url(#a)"/>
-<text x="717" y="1380" font-size="22.5" fill="#555555" text-anchor="start">기억 저장과 검색</text>
-</g>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3ZTJkYmE4Mi05ZGIwLTRkNzctYjYzYS1iNmY1MzU2NDQ5YmQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaBJzkH6vcWMitZUnmwTrpRwAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0MWQwZjI3Yi0yODljLTQwMjAtODNlMy1mYmY0MTlhMjk2NmVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoVaW9tYrERAivVaBUG4TfPQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggNn2TDw3lDD+Ps18TtzlVO+ZVYiquSkoqwLDEl7hOS9akZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGcJhAOnkmI5r56amHxQZgkAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIKw/ZhOXtVFMhbYdi+TUKO89gE1JvIl6GM8JKnftTvhEZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS+uZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjdlMmRiYTgyLTlkYjAtNGQ3Ny1iNjNhLWI2ZjUzNTY0NDliZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjY1MDBiMTJkLTY4M2EtNGNiYy05NTIzLTk3MTczZGQ5ZWNkMHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA2fZMPDeUMP4+zXxO3OVU75lViKq5KSirAsMSXuE5L1qJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggoop8P1gpf+9ne1eUU7ZmwQ5tV7P22RJxYYGIf5solnWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg6//61TZQJE4vs6TCeonKuuWhMrw7EcxkS+nx4lFMmKZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQERR0WUgLdvg0NGebb4KX/4DdNNHK4pj5f2cW3peJ++4+mrQGeOUibuNyNi1mP7LaX7JpmiQy6Mgjv2DQvCZKRM=</c2pa:manifest></metadata></svg>
+<rect width="1560" height="2826" fill="#fff"/>
+<rect x="697" y="40" width="483" height="622" rx="7" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.9"/>
+<text x="720" y="74" font-size="22.5" fill="#555555" text-anchor="start">클라우드 (Default 환경)</text>
+<text x="720" y="106" font-size="20" fill="#555555" text-anchor="start">홈서버 접속 허용, 키는 접속할 때 붙음</text>
+<rect x="743" y="128" width="391" height="182" rx="7" fill="#dcebfb" stroke="#3478c0" stroke-width="1.9"/>
+<text x="938.5" y="167" font-size="26" fill="#000000" text-anchor="middle">메인 대화</text>
+<rect x="758" y="185" width="361" height="52" rx="7" fill="#fbe0d6" stroke="#c4593a" stroke-width="1.9"/>
+<text x="938.5" y="219.4" font-size="24" fill="#000000" text-anchor="middle">스킬 플러그인</text>
+<rect x="758" y="245" width="361" height="52" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
+<text x="938.5" y="279.4" font-size="24" fill="#000000" text-anchor="middle">대화 저장: dk-common 훅</text>
+<rect x="743" y="380" width="391" height="242" rx="7" fill="#dcebfb" stroke="#3478c0" stroke-width="1.9"/>
+<text x="938.5" y="419" font-size="26" fill="#000000" text-anchor="middle">스레드 여러 개</text>
+<rect x="758" y="437" width="361" height="52" rx="7" fill="#fbe0d6" stroke="#c4593a" stroke-width="1.9"/>
+<text x="938.5" y="471.4" font-size="24" fill="#000000" text-anchor="middle">스킬 플러그인</text>
+<rect x="758" y="497" width="361" height="52" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
+<text x="938.5" y="531.4" font-size="24" fill="#000000" text-anchor="middle">대화 저장: 공식 플러그인</text>
+<rect x="758" y="557" width="361" height="52" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
+<text x="938.5" y="591.4" font-size="24" fill="#000000" text-anchor="middle">릴레이 (켤 때만)</text>
+<path d="M800 313V377" fill="none" stroke="#555555" stroke-width="2.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="818" y="352" font-size="22.5" fill="#555555" text-anchor="start">일 맡기기, 결과 보고</text>
+<rect x="220" y="720" width="960" height="724" rx="7" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.9"/>
+<text x="243" y="754" font-size="22.5" fill="#555555" text-anchor="start">노트북</text>
+<rect x="720" y="773" width="437" height="648" rx="7" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.9"/>
+<text x="743" y="807" font-size="22.5" fill="#555555" text-anchor="start">Claude Code 세션 여러 개</text>
+<rect x="743" y="826" width="391" height="242" rx="7" fill="#d5f2ea" stroke="#2a8f6f" stroke-width="1.9"/>
+<text x="938.5" y="865" font-size="26" fill="#000000" text-anchor="middle">노트북 세션 1</text>
+<rect x="758" y="883" width="361" height="52" rx="7" fill="#fbe0d6" stroke="#c4593a" stroke-width="1.9"/>
+<text x="938.5" y="917.4" font-size="24" fill="#000000" text-anchor="middle">스킬 플러그인</text>
+<rect x="758" y="943" width="361" height="52" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
+<text x="938.5" y="977.4" font-size="24" fill="#000000" text-anchor="middle">대화 저장: 공식 플러그인</text>
+<rect x="758" y="1003" width="361" height="52" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
+<text x="938.5" y="1037.4" font-size="24" fill="#000000" text-anchor="middle">릴레이 (켤 때만)</text>
+<rect x="743" y="1132" width="391" height="242" rx="7" fill="#d5f2ea" stroke="#2a8f6f" stroke-width="1.9"/>
+<text x="938.5" y="1171" font-size="26" fill="#000000" text-anchor="middle">노트북 세션 2</text>
+<rect x="758" y="1189" width="361" height="52" rx="7" fill="#fbe0d6" stroke="#c4593a" stroke-width="1.9"/>
+<text x="938.5" y="1223.4" font-size="24" fill="#000000" text-anchor="middle">스킬 플러그인</text>
+<rect x="758" y="1249" width="361" height="52" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
+<text x="938.5" y="1283.4" font-size="24" fill="#000000" text-anchor="middle">대화 저장: 공식 플러그인</text>
+<rect x="758" y="1309" width="361" height="52" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
+<text x="938.5" y="1343.4" font-size="24" fill="#000000" text-anchor="middle">릴레이 (켤 때만)</text>
+<path d="M800 1071V1129" fill="none" stroke="#555555" stroke-width="2.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="818" y="1108" font-size="22.5" fill="#555555" text-anchor="start">기본 메시지 기능</text>
+<rect x="220" y="230" width="286" height="144" rx="7" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.9"/>
+<text x="243" y="264" font-size="22.5" fill="#555555" text-anchor="start">모바일</text>
+<rect x="243" y="283" width="240" height="68" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
+<text x="363.0" y="326.1" font-size="26" fill="#000000" text-anchor="middle">Claude 앱</text>
+<rect x="40" y="890" width="110" height="68" rx="7" fill="#fbeccb" stroke="#b8862b" stroke-width="1.9"/>
+<text x="95.0" y="933.1" font-size="26" fill="#000000" text-anchor="middle">사람</text>
+<rect x="243" y="890" width="240" height="68" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
+<text x="363.0" y="933.1" font-size="26" fill="#000000" text-anchor="middle">데스크톱 앱</text>
+<rect x="243" y="1120" width="240" height="68" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
+<text x="363.0" y="1163.1" font-size="26" fill="#000000" text-anchor="middle">터미널</text>
+<path d="M150 924H240" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
+<path d="M185 924V317H240" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
+<path d="M185 924V1154H240" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
+<circle cx="185" cy="924" r="6.5" fill="#555555"/>
+<path d="M483 304H694" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
+<path d="M483 328H650V830H717" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
+<path d="M483 911H590V420H639A11 11 0 0 1 661 420H694" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
+<path d="M483 937H717" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
+<path d="M483 1154H717" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
+<text x="664" y="698" font-size="22.5" fill="#555555" text-anchor="start">원격 제어</text>
+<rect x="40" y="1512" width="782" height="244" rx="7" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.9"/>
+<text x="63" y="1546" font-size="22.5" fill="#555555" text-anchor="start">스킬 저장소 (GitHub, dk-skills)</text>
+<rect x="63" y="1565" width="240" height="78" rx="7" fill="#fbe0d6" stroke="#c4593a" stroke-width="1.9"/>
+<text x="183.0" y="1599.6" font-size="26" fill="#000000" text-anchor="middle">dk-common</text>
+<text x="183.0" y="1629.6" font-size="20" fill="#555555" text-anchor="middle">연결, 지식, 릴레이</text>
+<rect x="311" y="1565" width="240" height="78" rx="7" fill="#fbe0d6" stroke="#c4593a" stroke-width="1.9"/>
+<text x="431.0" y="1599.6" font-size="26" fill="#000000" text-anchor="middle">dk-planning</text>
+<text x="431.0" y="1629.6" font-size="20" fill="#555555" text-anchor="middle">기획</text>
+<rect x="559" y="1565" width="240" height="78" rx="7" fill="#fbe0d6" stroke="#c4593a" stroke-width="1.9"/>
+<text x="679.0" y="1599.6" font-size="26" fill="#000000" text-anchor="middle">dk-research</text>
+<text x="679.0" y="1629.6" font-size="20" fill="#555555" text-anchor="middle">리서치 (뼈대만 있음)</text>
+<rect x="63" y="1651" width="240" height="78" rx="7" fill="#fbe0d6" stroke="#c4593a" stroke-width="1.9"/>
+<text x="183.0" y="1685.6" font-size="26" fill="#000000" text-anchor="middle">dk-py</text>
+<text x="183.0" y="1715.6" font-size="20" fill="#555555" text-anchor="middle">코딩: 파이썬 백엔드</text>
+<rect x="311" y="1651" width="240" height="78" rx="7" fill="#fbe0d6" stroke="#c4593a" stroke-width="1.9"/>
+<text x="431.0" y="1685.6" font-size="26" fill="#000000" text-anchor="middle">dk-spring</text>
+<text x="431.0" y="1715.6" font-size="20" fill="#555555" text-anchor="middle">코딩: 자바 백엔드</text>
+<rect x="559" y="1651" width="240" height="78" rx="7" fill="#fbe0d6" stroke="#c4593a" stroke-width="1.9"/>
+<text x="679.0" y="1685.6" font-size="26" fill="#000000" text-anchor="middle">dk-fe</text>
+<text x="679.0" y="1715.6" font-size="20" fill="#555555" text-anchor="middle">코딩: 프론트엔드</text>
+<rect x="945" y="1595" width="212" height="78" rx="7" fill="#fbe0d6" stroke="#c4593a" stroke-width="1.9"/>
+<text x="1051.0" y="1629.6" font-size="26" fill="#000000" text-anchor="middle">Claude 계정</text>
+<text x="1051.0" y="1659.6" font-size="20" fill="#555555" text-anchor="middle">켜 둔 플러그인</text>
+<path d="M822 1634H942" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="9 7" marker-end="url(#a)"/>
+<text x="882" y="1618" font-size="20" fill="#555555" text-anchor="middle">병합 후</text>
+<path d="M1157 1634H1215V211H1122" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="9 7" marker-end="url(#a)"/>
+<text x="1203" y="1492" font-size="22.5" fill="#555555" text-anchor="end">자동으로 내려받음</text>
+<path d="M1215 463H1122" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="9 7" marker-end="url(#a)"/>
+<circle cx="1215" cy="463" r="6.5" fill="#555555"/>
+<path d="M760 1512V1424" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="9 7" marker-end="url(#a)"/>
+<text x="742" y="1492" font-size="22.5" fill="#555555" text-anchor="end">노트북에 직접 설치 (dk-common)</text>
+<path d="M1137 402H1204A11 11 0 0 1 1226 402H1300V1879" fill="none" stroke="#555555" stroke-width="2.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M1300 848H1226A11 11 0 0 0 1204 848H1137" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
+<circle cx="1300" cy="848" r="6.5" fill="#555555"/>
+<path d="M1300 1154H1226A11 11 0 0 0 1204 1154H1137" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
+<circle cx="1300" cy="1154" r="6.5" fill="#555555"/>
+<path d="M1395 1879V150H1137" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="2.8 5" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M1395 430H1311A11 11 0 0 0 1289 430H1226A11 11 0 0 0 1204 430H1137" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="2.8 5" marker-end="url(#a)"/>
+<circle cx="1395" cy="430" r="6.5" fill="#555555"/>
+<path d="M1395 874H1311A11 11 0 0 0 1289 874H1226A11 11 0 0 0 1204 874H1137" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="2.8 5" marker-end="url(#a)"/>
+<circle cx="1395" cy="874" r="6.5" fill="#555555"/>
+<path d="M1395 1180H1311A11 11 0 0 0 1289 1180H1226A11 11 0 0 0 1204 1180H1137" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="2.8 5" marker-end="url(#a)"/>
+<circle cx="1395" cy="1180" r="6.5" fill="#555555"/>
+<text x="1313" y="700" font-size="22.5" fill="#555555" text-anchor="start">메시지</text>
+<text x="1408" y="686" font-size="22.5" fill="#555555" text-anchor="start">대화 저장</text>
+<text x="1408" y="715" font-size="22.5" fill="#555555" text-anchor="start">지식 검색</text>
+<rect x="40" y="1822" width="1093" height="610" rx="7" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.9"/>
+<text x="63" y="1856" font-size="22.5" fill="#555555" text-anchor="start">홈서버 (쿠버네티스, 노드 1대)</text>
+<rect x="1215" y="1882" width="265" height="76" rx="7" fill="#eeeeee" stroke="#888888" stroke-width="1.9"/>
+<text x="1347.5" y="1929.1" font-size="26" fill="#000000" text-anchor="middle">Cloudflare</text>
+<rect x="890" y="1882" width="220" height="76" rx="7" fill="#eeeeee" stroke="#888888" stroke-width="1.9"/>
+<text x="1000.0" y="1928.4" font-size="24" fill="#000000" text-anchor="middle">ingress-nginx</text>
+<path d="M1215 1920H1113" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
+<path d="M890 1920H852V2262H816" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
+<path d="M852 1980H816" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
+<circle cx="852" cy="1980" r="6.5" fill="#555555"/>
+<rect x="63" y="1875" width="750" height="236" rx="7" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.9"/>
+<text x="86" y="1909" font-size="22.5" fill="#555555" text-anchor="start">Cotal: 파드 1개, {접속 URL, 발급 URL, 비공개}</text>
+<rect x="86" y="1927" width="170" height="62" rx="7" fill="#dcebfb" stroke="#3478c0" stroke-width="1.9"/>
+<text x="171.0" y="1966.4" font-size="24" fill="#000000" text-anchor="middle">포트 전달</text>
+<rect x="264" y="1927" width="170" height="62" rx="7" fill="#dcebfb" stroke="#3478c0" stroke-width="1.9"/>
+<text x="349.0" y="1966.4" font-size="24" fill="#000000" text-anchor="middle">메시지 브로커</text>
+<rect x="442" y="1927" width="170" height="62" rx="7" fill="#dcebfb" stroke="#3478c0" stroke-width="1.9"/>
+<text x="527.0" y="1966.4" font-size="24" fill="#000000" text-anchor="middle">전달 담당</text>
+<rect x="620" y="1927" width="170" height="62" rx="7" fill="#fbeccb" stroke="#b8862b" stroke-width="1.9"/>
+<text x="705.0" y="1966.4" font-size="24" fill="#000000" text-anchor="middle">발급 서비스</text>
+<text x="86" y="2027" font-size="22.5" fill="#555555" text-anchor="start">메시지는 디스크에 보관</text>
+<text x="86" y="2059" font-size="22.5" fill="#555555" text-anchor="start">접속 중인 목록은 램에만 있음</text>
+<text x="86" y="2091" font-size="22.5" fill="#555555" text-anchor="start">발급 서비스는 릴레이를 켠 세션마다 접속 파일을 줌</text>
+<rect x="63" y="2131" width="750" height="278" rx="7" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.9"/>
+<text x="86" y="2165" font-size="22.5" fill="#555555" text-anchor="start">Hindsight: 파드 3개</text>
+<rect x="86" y="2183" width="704" height="52" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
+<text x="104" y="2218" font-size="24" fill="#000000" text-anchor="start">API</text>
+<text x="773" y="2217" font-size="22.5" fill="#555555" text-anchor="end">{API 접속 URL, 비공개}</text>
+<rect x="86" y="2243" width="704" height="52" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
+<text x="104" y="2278" font-size="24" fill="#000000" text-anchor="start">관리 화면</text>
+<text x="773" y="2277" font-size="22.5" fill="#555555" text-anchor="end">{화면 접속 URL, 비공개}</text>
+<rect x="86" y="2303" width="704" height="52" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
+<text x="104" y="2338" font-size="24" fill="#000000" text-anchor="start">PostgreSQL</text>
+<text x="773" y="2337" font-size="22.5" fill="#555555" text-anchor="end">work 뱅크: 대화 원문, 지식, 태그</text>
+<text x="86" y="2391" font-size="20" fill="#555555" text-anchor="start">API가 Claude 구독으로 대화에서 지식을 뽑음</text>
+<path d="M63 2474H125" fill="none" stroke="#555555" stroke-width="2.8" marker-end="url(#a)"/>
+<text x="140" y="2482" font-size="22.5" fill="#555555" text-anchor="start">접속, 메시지</text>
+<path d="M370 2474H432" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="9 7" marker-end="url(#a)"/>
+<text x="447" y="2482" font-size="22.5" fill="#555555" text-anchor="start">스킬 설치</text>
+<path d="M640 2474H702" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="2.8 5" marker-end="url(#a)"/>
+<text x="717" y="2482" font-size="22.5" fill="#555555" text-anchor="start">대화 저장과 지식 검색</text>
+<rect x="40" y="2524" width="1480" height="262" rx="7" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.9"/>
+<text x="63" y="2558" font-size="22.5" fill="#555555" text-anchor="start">지식이 도는 순서</text>
+<rect x="63.0" y="2578" width="240" height="120" rx="7" fill="#dcebfb" stroke="#3478c0" stroke-width="1.9"/>
+<text x="183.0" y="2620.1" font-size="26" fill="#000000" text-anchor="middle">대화</text>
+<text x="183.0" y="2650.1" font-size="20" fill="#555555" text-anchor="middle">메인, 스레드,</text>
+<text x="183.0" y="2677.1" font-size="20" fill="#555555" text-anchor="middle">노트북</text>
+<rect x="361.5" y="2578" width="240" height="120" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
+<text x="481.5" y="2620.1" font-size="26" fill="#000000" text-anchor="middle">대화 저장</text>
+<text x="481.5" y="2650.1" font-size="20" fill="#555555" text-anchor="middle">work 뱅크에</text>
+<text x="481.5" y="2677.1" font-size="20" fill="#555555" text-anchor="middle">원문으로 보관</text>
+<path d="M303.0 2638H358.5" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="2.8 5" marker-end="url(#a)"/>
+<rect x="660.0" y="2578" width="240" height="120" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
+<text x="780.0" y="2620.1" font-size="26" fill="#000000" text-anchor="middle">지식 추출</text>
+<text x="780.0" y="2650.1" font-size="20" fill="#555555" text-anchor="middle">다시 쓸 피드백만</text>
+<text x="780.0" y="2677.1" font-size="20" fill="#555555" text-anchor="middle">골라 뽑음</text>
+<path d="M601.5 2638H657.0" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="2.8 5" marker-end="url(#a)"/>
+<rect x="958.5" y="2578" width="240" height="120" rx="7" fill="#e6e0fb" stroke="#7a63d0" stroke-width="1.9"/>
+<text x="1078.5" y="2620.1" font-size="26" fill="#000000" text-anchor="middle">태그</text>
+<text x="1078.5" y="2650.1" font-size="20" fill="#555555" text-anchor="middle">코딩, 기획, 리서치</text>
+<text x="1078.5" y="2677.1" font-size="20" fill="#555555" text-anchor="middle">공통은 태그 없음</text>
+<path d="M900.0 2638H955.5" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="2.8 5" marker-end="url(#a)"/>
+<rect x="1257.0" y="2578" width="240" height="120" rx="7" fill="#dcebfb" stroke="#3478c0" stroke-width="1.9"/>
+<text x="1377.0" y="2620.1" font-size="26" fill="#000000" text-anchor="middle">검색</text>
+<text x="1377.0" y="2650.1" font-size="20" fill="#555555" text-anchor="middle">첫 질문, 기획 시작,</text>
+<text x="1377.0" y="2677.1" font-size="20" fill="#555555" text-anchor="middle">직접 물어볼 때</text>
+<path d="M1198.5 2638H1254.0" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="2.8 5" marker-end="url(#a)"/>
+<path d="M1377.0 2698V2744H183V2701" fill="none" stroke="#555555" stroke-width="2.8" stroke-dasharray="2.8 5" marker-end="url(#a)"/>
+<rect x="640" y="2728" width="280" height="32" fill="#fff"/>
+<text x="780" y="2752" font-size="22.5" fill="#555555" text-anchor="middle">다음 작업에 다시 씀</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozOTdlNTU2OC01ZWFmLTRmMzEtOWY4MC0wMGRmNzkyZjU5YWIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLKMMZfaCNkL/h68Z3vZK5sAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1YWZjNjNiOS1kNjc3LTRjMTMtOTkyZi0xMGQ1YWFmY2U3NmZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo87gKGmc8h+2Lzu03+9q7WgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg+0JrV/HI6IDLnV1yUP9tV1sIlKYPKtw+u8W0WWvHUQikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaG85YN07VCtL2FHcJapm8KsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICFee14dh5PJKS0s+7UqJffQjERDzXXoMoGYj8hk1GhMZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUtrZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjM5N2U1NTY4LTVlYWYtNGYzMS05ZjgwLTAwZGY3OTJmNTlhYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjgxY2NlYmM2LTY4MjAtNDkzMi04MTNmLWM4OTQyZmRmNWY3NXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD7QmtX8cjogMudXXJQ/21XWwiUpg8q3D67xbRZa8dRCKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggV5gNsuWWijNgeL1TubYXq2fI7ct1Me8E0kz8cvKYS5GiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg6pc3feU8wiQ20raFP6iZJzFedDD9aSYo4Mk/mLbI9d50Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQK/V45HiNWWnEK6zoofbk1eexPsLPu9uZ3AxtIKakGgbQX34DjJSTTlgHOOg+XYEXpNekJ2gtYrpd1pF3JDdD/w=</c2pa:manifest></metadata></svg>
